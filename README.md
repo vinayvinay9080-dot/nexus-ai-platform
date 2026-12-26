@@ -42,7 +42,7 @@ It is designed as a real portfolio product: authenticated dashboard, workspaces,
 - 📤 **Exportable reports** — Markdown task reports
 - 📱 **Responsive premium UI** — dark futuristic dashboard for phone and desktop
 - 🐳 **Docker Compose** — frontend, backend, PostgreSQL and Redis
-- ✅ **Automated tests** — backend integration tests and frontend production build in GitHub Actions
+- ✅ **Automated tests** — backend integration tests and frontend production build; CI workflow template included in `docs/github-actions-ci.yml`
 
 ## 🏗️ Architecture
 
